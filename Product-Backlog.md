@@ -8,5 +8,7 @@ Product Backlog for Augmented City Finder
 6. Show camera view in app
 7. Evaluate visible cities
 8. Show cities and distances in app (camera view)
+
 (9. Get and show additional information about the cities)
+
 (10. Upload user information to server)
