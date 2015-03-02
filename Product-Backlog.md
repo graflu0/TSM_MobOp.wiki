@@ -1,6 +1,6 @@
 Product Backlog for Augmented City Finder
 
-1. Find out coordinate1. 1. s of device
+1. Find out coordinates of device
 2. Find out oriatation of device
 3. Create list of Cities with their coordinates on server
 4. Get city list from server and store it on client
