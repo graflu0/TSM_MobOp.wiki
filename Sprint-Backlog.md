@@ -1,9 +1,9 @@
 Sprint 2 (02.03. bis 09.03.)
 -----------------------------
-* set up project in svc (Thomas)
+* <span style="text-decoration:line-through;">set up project in svc</span> (Thomas)
 * GUI MockUp (Thomas)
-* Get coordinates of device (Thomas)
-* Get oriantation of device (Nils)
+* <span style="text-decoration:line-through;">Get coordinates of device</span> (Thomas)
+* <span style="text-decoration:line-through;">Get oriantation of device</span> (Nils) (Sorry, ha gmeint das muss ich mache...(Thomas))
 * Get access to camera (Nils)
 * Server (Lucas)
 
