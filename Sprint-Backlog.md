@@ -1,7 +1,7 @@
 Sprint 3 (09.03. bis 16.03.)
 -----------------------------
 - [x] Merging the two apps into one (Nils)
-- [ ] Fill local DB for cities (european capitals) (Thomas)
+- [x] Fill local DB for cities (european capitals) (Thomas)
 - [x] Calculate distance between two points (Nils)
 - [ ] Calculate cursor position on screen (Nils)
 - [ ] Deploy server on openshift (Lucas)
