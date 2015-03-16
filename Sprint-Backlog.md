@@ -6,7 +6,7 @@ Sprint 3 (09.03. bis 16.03.)
 - [ ] Calculate cursor position on screen (Nils)
 - [ ] Deploy server on openshift (Lucas)
 - [ ] Define REST interface (Lucas)
-- [ ] Define interface for position and orientation (Thomas)
+- [x] Define interface for position and orientation (Thomas)
 
 Sprint 2 (02.03. bis 09.03.)
 -----------------------------
