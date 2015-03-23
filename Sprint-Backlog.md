@@ -1,13 +1,27 @@
+Sprint 5 (23.03. bis 30.03.)
+-----------------------------
+- [ ] Server delivers cities (Lucas)
+- [ ] Server-Client Communication (Lucas)
+- [ ] DB-Scheme (Lucas)
+- [ ] Device ID (Lucas)
+- [ ] Rest Interface for pushing additional cities to server (Lucas)
+- [ ] Calculate cursor position on screen (Nils)
+- [ ] Load Cities from DB to Screen (Nils)
+- [ ] City onClickListener (Nils)
+- [ ] Personalize list of cities (Thomas)
+- [ ] Add additional cities (Thomas)
+- [ ] Push additional cities to server (Thomas)
+
 Sprint 4 (16.03. bis 23.03.)
 -----------------------------
 - [ ] Server delivers cities (Lucas)
 - [ ] Server-Client Communication (Lucas)
-- [ ] Read cities from DB (Thomas)
+- [x] Read cities from DB (Thomas)
 - [x] Update notification from Listener (Thomas)
 - [ ] Calculate cursor position on screen (Nils)
-- [ ] Service for Calculations (Nils)
-- [ ] Show city names on screen (Nils)
-- [ ] Merge code (Nils)
+- [x] Service for Calculations (Nils)
+- [x] Show city names on screen (Nils)
+- [x] Merge code (Nils)
 
 Sprint 3 (09.03. bis 16.03.)
 -----------------------------
