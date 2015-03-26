@@ -1,7 +1,6 @@
 # Server:
 http://acf-mobop.rhcloud.com/rest/v1/
 
-Methoden:
 ## Pfad: /city
 ### GET
 liefert alle "globale" Städte zurück
