@@ -2,7 +2,7 @@ Sprint 5 (23.03. bis 30.03.)
 -----------------------------
 - [ ] Server delivers cities (Lucas)
 - [ ] Server-Client Communication (Lucas)
-- [ ] DB-Scheme (Lucas)
+- [x] DB-Scheme (Lucas)
 - [ ] Device ID (Lucas)
 - [ ] Rest Interface for pushing additional cities to server (Lucas)
 - [ ] Calculate cursor position on screen (Nils)
