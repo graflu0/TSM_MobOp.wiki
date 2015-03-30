@@ -1,6 +1,6 @@
 DB Schema eines city-Objekts
 
-Tabelle City /
+Tabelle City //
 ID -> PK /
 name
 country -> FK
