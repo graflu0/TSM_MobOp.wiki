@@ -1,6 +1,6 @@
 Sprint 6 (30.03. bis 06.03.)
 -----------------------------
-- [ ] Server delivers cities (Lucas)
+- [x] Server delivers cities (Lucas)
 - [ ] Server-Client Communication (Lucas)
 - [ ] Rest Interface for pushing additional cities to server (Lucas)
 - [ ] Calculate cursor position on screen (Nils)
